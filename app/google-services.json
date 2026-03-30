@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1091905177341",
+    "project_id": "tuan7dtb-a12c3",
+    "storage_bucket": "tuan7dtb-a12c3.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1091905177341:android:27c1e59fce73b4f69d6094",
+        "android_client_info": {
+          "package_name": "com.example.tuan7"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBukRmof8LNUV6-651y6HWQvKgT05-xFx0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
